@@ -69,4 +69,4 @@ Python (pandas, NumPy, scikit-learn, Matplotlib) · Google Colab
 
 ## Notebook
 
-The full analysis notebook is linked from the [portfolio project page](https://reham-almirabi.framer.website/works/customer-churn-reduction-proposal).
+The full analysis is in [customer_churn_analysis.ipynb](customer_churn_analysis.ipynb) — open it in Google Colab or view it directly on GitHub.
